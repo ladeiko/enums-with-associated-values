@@ -1,0 +1,27 @@
+{
+  "name": "enums-with-associated-values",
+  "version": "1.0.0",
+  "description": "Enums for typescript with associated values like it made in Swift",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write \"**/*.ts\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ladeiko/enums-with-associated-values.git"
+  },
+  "keywords": [
+    "enums"
+  ],
+  "author": "Siarhei Ladzeika <sergey.ladeiko@gmail.com> (https://github.com/ladeiko)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ladeiko/enums-with-associated-values/issues"
+  },
+  "homepage": "https://github.com/ladeiko/enums-with-associated-values#readme",
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "prettier-plugin-organize-imports": "^4.2.0"
+  }
+}
