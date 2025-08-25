@@ -14,17 +14,13 @@ A TypeScript implementation that mimics Swift's enum with associated values patt
 ## Installation
 
 ```bash
-npm install typescript
+npm install enums-with-associated-values
 ```
 
 ## Usage
 
 ```typescript
-type EnumValue<T, V> = { type: T; value: V };
-
-function createEnumValue<T, V>(type: T, value: V): EnumValue<T, V> {
-    return { type, value };
-}
+import { EnumValue, createEnumValue } from 'enums-with-associated-values';
 ```
 
 ## Example Implementations
@@ -32,6 +28,8 @@ function createEnumValue<T, V>(type: T, value: V): EnumValue<T, V> {
 ### Result Type
 
 ```typescript
+import { EnumValue, createEnumValue } from 'enums-with-associated-values';
+
 namespace Result {
     export type Success = EnumValue<'success', string>;
     export type Failure = EnumValue<'failure', Error>;
@@ -49,6 +47,8 @@ const result = Result.success("Operation completed");
 ### Network Response
 
 ```typescript
+import { EnumValue, createEnumValue } from 'enums-with-associated-values';
+
 namespace NetworkResponse {
     export type Data = EnumValue<'data', { content: any; timestamp: number }>;
     export type Error = EnumValue<'error', { code: number; message: string }>;
@@ -69,6 +69,8 @@ namespace NetworkResponse {
 ### Payment method
 
 ```typescript
+import { EnumValue, createEnumValue } from 'enums-with-associated-values';
+
 namespace PaymentMethod {
     export type CreditCard = EnumValue<'creditCard', {
         number: string;
@@ -89,6 +91,8 @@ namespace PaymentMethod {
 ### Pattern matching
 
 ```typescript
+import { EnumValue, createEnumValue } from 'enums-with-associated-values';
+
 function handleNetworkResponse(response: NetworkResponse.NetworkResponse): string {
     switch (response.type) {
         case 'data':
